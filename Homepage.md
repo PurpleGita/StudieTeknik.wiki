@@ -7,3 +7,4 @@ Welcome to the StudieTeknik wiki!
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
 
+![Opgave1](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture.PNG)
