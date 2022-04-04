@@ -8,3 +8,15 @@ Welcome to the StudieTeknik wiki!
 
 
 ![Opgave1](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture.PNG)
+
+![Opgave2](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture2.PNG)
+
+![Opgave3](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture3.PNG)
+
+![Opgave4](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture4.PNG)
+
+![Opgave5](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capturer5.PNG)
+
+![Opgave6](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture6.PNG)
+
+![Opgave7](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture7.PNG)
