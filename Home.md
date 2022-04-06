@@ -6,6 +6,7 @@ Welcome to the StudieTeknik wiki!
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
+### Burndown Chart : [Her](https://github.com/PurpleGita/StudieTeknik/projects/1)
 
 ![Opgave1](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture.PNG)
 
