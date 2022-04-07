@@ -8,4 +8,4 @@
 
 ##Wireframe:
 
-![Wireframe](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/UseCase.PNG)
+![Wireframe](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Wireframe.png)
