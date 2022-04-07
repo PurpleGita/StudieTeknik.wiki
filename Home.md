@@ -3,13 +3,15 @@ Welcome to the StudieTeknik wiki!
 
 ### Målpind: [Se Målpind](https://github.com/PurpleGita/StudieTeknik/wiki/M%C3%A5lpind)
 
-### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
-
 ### Burndown Chart : [Her](https://github.com/PurpleGita/StudieTeknik/projects/1)
 
 ### Planlægning af Projekter: [Her](https://github.com/PurpleGita/StudieTeknik/wiki/Planl%C3%A6gning-af-Projekter)
 
 ### UseCase Digram og beskrivelse: [her](https://github.com/PurpleGita/StudieTeknik/wiki/UseCase)
+
+### Desgin: her
+
+### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
 ![Opgave1](https://raw.githubusercontent.com/PurpleGita/StudieTeknik/main/Capture.PNG)
 
