@@ -7,9 +7,9 @@ Welcome to the StudieTeknik wiki!
 
 ### Planlægning af Projekter: [Her](https://github.com/PurpleGita/StudieTeknik/wiki/Planl%C3%A6gning-af-Projekter)
 
-### UseCase Digram og beskrivelse: [her](https://github.com/PurpleGita/StudieTeknik/wiki/UseCase)
+### UseCase Digram og beskrivelse: [Her](https://github.com/PurpleGita/StudieTeknik/wiki/UseCase)
 
-### Desgin: her
+### Desgin: [Her](https://github.com/PurpleGita/StudieTeknik/wiki/Desgin)
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 
